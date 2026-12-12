@@ -78,8 +78,8 @@ sudo apt install elio`,
 export const features = [
   {
     icon: "panels",
-    title: "Adaptive layout",
-    body: "Panes adapt to terminal size for the layout to stay clear and readable.",
+    title: "Adaptive layout and tabs",
+    body: "Browse in up to 10 tabs with panes that adapt to your terminal size.",
   },
   {
     icon: "preview",
@@ -114,7 +114,7 @@ export const features = [
   {
     icon: "trash",
     title: "Trash management",
-    body: "Trash, restore, or permanently delete files on Linux, macOS, and BSD.",
+    body: "Trash, restore, or permanently delete files on Linux, macOS, Windows, and BSD.",
   },
   {
     icon: "views",

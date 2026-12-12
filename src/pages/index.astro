@@ -5,7 +5,7 @@ import { AppWindow, Archive, Check, ChevronLeft, ChevronRight, Copy, CopyPlus, I
 
 const heroTitle = "elio";
 const homeUrl = "https://elio-fm.github.io/";
-const homeDescription = "Snappy terminal file manager (TUI) with three-pane layout, inline previews, rich previews, keyboard-first workflows, and trash support.";
+const homeDescription = "Snappy terminal file manager (TUI) with tabs, an adaptive three-pane layout, rich inline previews, keyboard-first workflows, and trash support.";
 const heroIntro = "Snappy, batteries-included terminal file manager";
 const quickStartOptions = installOptions.map(({ name, quickStartLabel, command }) => ({
   name: quickStartLabel ?? name,
@@ -28,7 +28,7 @@ const homeStructuredData = {
   name: "elio",
   alternateName: "elio fm",
   applicationCategory: "UtilitiesApplication",
-  operatingSystem: "Linux, macOS, BSD",
+  operatingSystem: "Linux, macOS, BSD, Windows",
   description: homeDescription,
   url: homeUrl,
   downloadUrl: `${homeUrl}install/`,
@@ -37,6 +37,7 @@ const homeStructuredData = {
   image: `${homeUrl}images/logo.png`,
   screenshot: `${homeUrl}images/default.webp`,
   featureList: [
+    "Tabbed browsing",
     "Adaptive layout",
     "Preview coverage",
     "Inline image previews",

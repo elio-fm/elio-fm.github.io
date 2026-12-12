@@ -34,7 +34,7 @@ export const docsNav = [
   {
     label: "Default controls",
     href: "/docs/controls/",
-    description: "Default bindings, mouse behavior, and the help overlay.",
+    description: "Default bindings, browser tabs, mouse behavior, and the help overlay.",
   },
   {
     label: "File operations",
@@ -49,7 +49,7 @@ export const docsNav = [
   {
     label: "Configuration",
     href: "/docs/configuration/",
-    description: "Startup behavior, Places, Go-to, layout, and keys.",
+    description: "Startup behavior, tabs, item metadata, Places, layout, and keys.",
   },
   {
     label: "Themes",
@@ -106,7 +106,11 @@ export const themePaths = [
 export const configSections = [
   {
     name: "[ui]",
-    body: "Startup options like top bar, hidden files, grid view, and grid zoom.",
+    body: "Startup view, sorting, item timestamps, and metadata fields.",
+  },
+  {
+    name: "[tabs]",
+    body: "Where new browser tabs open and how the tab shortcuts behave.",
   },
   {
     name: "[preview]",
@@ -134,8 +138,23 @@ export const configSections = [
   },
   {
     name: "[keys]",
-    body: "Browser action bindings: single keys, lists, named keys, modifiers, and unbound actions.",
+    body: "Browser and prompt bindings, including lists, modifiers, and unbound actions.",
   },
+];
+
+export const portalTerminals = [
+  "kitty",
+  "ghostty",
+  "foot",
+  "footclient",
+  "wezterm",
+  "alacritty",
+  "rio",
+  "konsole",
+  "gnome-terminal",
+  "xterm",
+  "lxterminal",
+  "contour",
 ];
 
 export const themeSections = [
@@ -282,6 +301,12 @@ export const imagePreviewSupport = [
     status: "Auto-detected",
     tone: "auto",
   },
+  {
+    terminal: "Contour",
+    protocol: "Sixel",
+    status: "Auto-detected",
+    tone: "auto",
+  },
 ];
 
 export const environmentVariables = [
@@ -343,7 +368,7 @@ export const overviewCards = [
   },
   {
     title: "Configuration",
-    body: "Startup behavior, Places, Go-to, open rules, pane layout, and key overrides.",
+    body: "Startup behavior, tabs, item metadata, Places, pane layout, and key overrides.",
     href: "/docs/configuration/",
     icon: FileCode2,
     tone: "blue",

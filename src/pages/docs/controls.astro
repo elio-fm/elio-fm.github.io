@@ -21,6 +21,15 @@ const controlColumns = [
       ],
     },
     {
+      title: "Tabs",
+      rows: [
+        [["Ctrl+T / Ctrl+W"], "Open or close a tab."],
+        [["Ctrl+Tab / Ctrl+Shift+Tab"], "Switch to the next or previous tab."],
+        [["Ctrl+1–Ctrl+9 / Ctrl+0"], "Jump to tabs 1–9 or tab 10."],
+        [["Click a tab"], "Switch to that tab."],
+      ],
+    },
+    {
       title: "Mouse",
       rows: [
         [["Click"], "Focus an item."],
@@ -45,10 +54,10 @@ const controlColumns = [
       title: "View",
       rows: [
         [["v"], "Switch between grid and list view."],
-        [["i / Alt+Enter"], "Show details for the focused item."],
         [["Ctrl++ / Ctrl+-"], "Zoom the grid in or out."],
         [["."], "Show or hide dotfiles."],
         [["s"], "Cycle the sort order."],
+        [["i / Alt+Enter"], "Open Item Details."],
         [["?"], "Open the live help overlay."],
         [["q"], "Quit."],
         [["Q"], "Quit without changing the parent shell directory."],
@@ -61,6 +70,9 @@ const controlColumns = [
       rows: [
         [["f"], "Fuzzy-find folders in the current tree."],
         [["Ctrl+F"], "Fuzzy-find files in the current tree."],
+        [["Tab"], "Switch Fuzzy Find between files and folders."],
+        [["↓ / Ctrl+N"], "Select the next Fuzzy Find result."],
+        [["↑ / Ctrl+P"], "Select the previous Fuzzy Find result."],
         [["Alt+D"], "Find duplicate files by content."],
         [["z"], "Jump with zoxide directory history."],
       ],
@@ -74,7 +86,7 @@ const controlColumns = [
         [["y"], "Yank (copy)."],
         [["x"], "Cut."],
         [["p"], "Paste yanked or cut items."],
-        [["c"], "Open the Copy to clipboard menu for names and paths."],
+        [["c"], "Open the Copy to clipboard menu."],
         [["Ctrl+C"], "Copy the focused item or selection to the system clipboard."],
         [["Ctrl+V"], "Paste items from the system clipboard; paste text in text-entry overlays."],
         [["-"], "Create absolute symlinks."],
@@ -95,6 +107,15 @@ const controlColumns = [
         [["!"], "Open your shell in the current folder."],
         [["o"], "Open with the default app."],
         [["O"], "Choose an app with Open With."],
+      ],
+    },
+    {
+      title: "Text editing",
+      rows: [
+        [["Home / Ctrl+A"], "Move to the start of the line."],
+        [["End / Ctrl+E"], "Move to the end of the line."],
+        [["← / Ctrl+B"], "Move one character left."],
+        [["→ / Ctrl+F"], "Move one character right."],
       ],
     },
   ],

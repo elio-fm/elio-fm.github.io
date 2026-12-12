@@ -4,6 +4,7 @@ import Prism from "prismjs";
 import "prismjs/components/prism-lua.js";
 import "prismjs/components/prism-toml.js";
 import { Check, Copy } from "lucide-static";
+import { portalTerminals } from "../../data/docs.js";
 
 const highlightPortalCommand = (code) => Prism.highlight(code, {
   "portal-subcommand": {
@@ -130,16 +131,7 @@ hl.window_rule({
         <p class="docs-command-note">Run <code class="docs-inline-code">elio portal enable</code> afterward to restart <code class="docs-inline-code">xdg-desktop-portal</code> and apply the change.</p>
         <p class="docs-command-note">Supported terminals:</p>
         <div class="docs-config-pill-row" aria-label="Supported portal terminals">
-          <code>kitty</code>
-          <code>ghostty</code>
-          <code>foot</code>
-          <code>footclient</code>
-          <code>wezterm</code>
-          <code>alacritty</code>
-          <code>rio</code>
-          <code>konsole</code>
-          <code>gnome-terminal</code>
-          <code>xterm</code>
+          {portalTerminals.map((terminal) => <code>{terminal}</code>)}
         </div>
       </article>
 
